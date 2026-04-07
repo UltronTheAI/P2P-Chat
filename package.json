@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "next build",
-    "dev": "next dev",
+    "build": "node init && next build",
+    "dev": "node init && next dev",
     "server": "nodemon server/signalingServer.ts",
-    "dev:start": "concurrently \"npm run dev\" \"npm run server\"",
-    "start": "next start",
+    "dev:start": "node init && concurrently \"npm run dev\" \"npm run server\"",
+    "start": "node init && next start",
     "server:production": "ts-node server/signalingServer.ts",
     "lint": "eslint"
   },
